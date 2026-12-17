@@ -1,0 +1,45 @@
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background:
+    url("../wireframes/undertale-BACKGROUND.jpg") center / cover fixed;
+    color: #eee8dc;
+    font-family: "Courier New", monospace;
+}
+
+.main_credits {
+    box-sizing: border-box;
+    width: min(400px, calc(100% - 32px));
+    min-height: 450px;
+    padding: 28px 32px;
+    border: 2px solid black;
+    border-radius: 32px;
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+#credits_h1 {
+    margin: 0 0 24px;
+    font-size: 2rem;
+}
+
+.main_credits h2 {
+    margin: 16px 0 8px;
+    padding-top: 12px;
+    border-top: 1px solid black;
+    color: #b7afa2;
+    font-size: 1rem;
+}
+
+.main_credits ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.5;
+}
+
+.main_credits br {
+    display: none;
+}
