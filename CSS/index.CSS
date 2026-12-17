@@ -1,0 +1,44 @@
+body{
+  height: 640px;
+  background-image: url("../photos/undertale-BACKGROUND.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+main{
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 300px;
+  height: 400px;
+  margin-left: 40%;
+  margin-top: 150px;
+  border-radius: 50px;
+  border: solid;
+  border-color: black;
+}
+
+#title{
+  margin-left: 75px;
+  color: white;
+}
+
+#new_game{
+  height: 50px;
+  width: 150px;
+  margin-left: 75px;
+  margin-top: 15px;
+  border-radius: 5px;
+  border: 0px;
+  background-color: darkgoldenrod;
+}
+
+#credit,
+#settings{
+  height: 50px;
+  width: 150px;
+  margin-left: 75px;
+  margin-top: 40px;
+  border-radius: 5px;
+  border: 0px;
+  background-color: darkgoldenrod;
+}
